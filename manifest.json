@@ -1,0 +1,16 @@
+{
+  "name": "Álbum Fotográfico Familiar",
+  "short_name": "Mi Álbum",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#1a1a1a",
+  "description": "Álbum digital familiar interactivo con música",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1040/1040254.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
